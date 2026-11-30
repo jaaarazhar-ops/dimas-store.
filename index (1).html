@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dimas Store - layanan sewa villa nyaman untuk liburan dan berkumpul bersama keluarga.">
+  <title>Dimas Store | Sewa Villa</title>
+  <style>
+    :root{--navy:#102b3f;--blue:#176b87;--mint:#dff4ee;--cream:#f7f8f5;--gold:#e5b85c;--ink:#20313b}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{text-decoration:none;color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(10px);border-bottom:1px solid #e9eeee}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-size:1.35rem;font-weight:800;color:var(--navy);letter-spacing:.3px}.brand span{color:var(--blue)}
+    .navlinks{display:flex;gap:26px;font-size:.95rem;font-weight:600}.navlinks a:hover{color:var(--blue)}
+    .btn{display:inline-block;background:var(--blue);color:white;padding:12px 21px;border-radius:9px;font-weight:700;border:0;cursor:pointer}
+    .btn:hover{background:var(--navy)}.btn.light{background:white;color:var(--navy)}
+    .hero{background:linear-gradient(100deg,#0c263bdc,#0c263b55),url('https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1800&q=85') center/cover;min-height:590px;display:flex;align-items:center;color:white}
+    .hero-copy{max-width:650px;padding:80px 0}.eyebrow{color:#f4d58c;text-transform:uppercase;letter-spacing:2px;font-size:.8rem;font-weight:800}
+    h1{font-size:clamp(2.5rem,6vw,4.7rem);line-height:1.08;margin:15px 0 20px}.hero p{font-size:1.12rem;max-width:540px;color:#f1f5f5}
+    section{padding:78px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.section-head h2{font-size:2.1rem;color:var(--navy);margin:0 0 8px}.section-head p{color:#64747b;margin:0}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:-38px;position:relative}
+    .feature{background:white;padding:24px;border-radius:14px;box-shadow:0 12px 35px #102b3f12;text-align:center}.feature b{display:block;color:var(--navy);font-size:1.05rem}.feature span{font-size:.9rem;color:#6b7b80}
+    .villa-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .villa{border:1px solid #e8eeee;border-radius:16px;overflow:hidden;background:white;box-shadow:0 8px 25px #102b3f0b}
+    .villa img{width:100%;height:220px;object-fit:cover;display:block}.villa-body{padding:20px}.villa h3{margin:0 0 5px;color:var(--navy)}.muted{color:#718087;font-size:.92rem}
+    .price{font-size:1.15rem;font-weight:800;color:var(--blue);margin:14px 0}.price small{font-size:.78rem;color:#718087;font-weight:400}
+    .tag{display:inline-block;background:var(--mint);color:#246b5c;padding:5px 10px;border-radius:20px;font-size:.75rem;font-weight:700}
+    .about{background:var(--cream)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+    .about img{width:100%;height:360px;object-fit:cover;border-radius:18px}.about h2{font-size:2.1rem;line-height:1.2;color:var(--navy)}
+    .checks{padding:0;list-style:none}.checks li{margin:12px 0}.checks li:before{content:"✓";color:var(--blue);font-weight:900;margin-right:10px}
+    .booking{background:var(--navy);color:white}.booking .section-head h2{color:white}.booking .section-head p{color:#c5d2d7}
+    form{max-width:760px;margin:auto;background:white;color:var(--ink);padding:28px;border-radius:16px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    label{font-size:.88rem;font-weight:700;display:block;margin-bottom:6px}input,select,textarea{width:100%;padding:12px;border:1px solid #d9e1e3;border-radius:8px;font:inherit;background:#fff}
+    .full{grid-column:1/-1}form button{width:100%;font-size:1rem}
+    footer{background:#091e2d;color:#d6e0e3;padding:28px 0;text-align:center;font-size:.9rem}
+    .notice{font-size:.8rem;color:#77878d;margin-top:12px;text-align:center}
+    @media(max-width:760px){.navlinks{gap:13px;font-size:.82rem}.navlinks a:nth-child(2){display:none}.hero{min-height:520px}.features,.villa-grid,.about-grid{grid-template-columns:1fr}.features{margin-top:18px}.about-grid{gap:25px}section{padding:58px 0}form{grid-template-columns:1fr;padding:20px}.full{grid-column:auto}.about img{height:260px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap"><nav>
+    <a class="brand" href="#">DIMAS <span>STORE</span></a>
+    <div class="navlinks"><a href="#beranda">Beranda</a><a href="#villa">Pilihan Villa</a><a href="#tentang">Tentang</a><a href="#booking">Booking</a></div>
+  </nav></div>
+</header>
+<main>
+  <section class="hero" id="beranda">
+    <div class="wrap"><div class="hero-copy">
+      <div class="eyebrow">Tempat nyaman untuk beristirahat</div>
+      <h1>Liburan nyaman, kenangan tak terlupakan.</h1>
+      <p>Temukan villa pilihan untuk menikmati waktu bersama keluarga dan teman. Pilih tempat menginap yang cocok untuk momen spesialmu.</p>
+      <a class="btn light" href="#villa">Lihat Pilihan Villa</a>
+    </div></div>
+  </section>
+  <div class="wrap">
+    <div class="features">
+      <div class="feature"><b>Tempat Nyaman</b><span>Ruang istirahat untuk melepas penat</span></div>
+      <div class="feature"><b>Pilihan Beragam</b><span>Pilih villa sesuai kebutuhan</span></div>
+      <div class="feature"><b>Pemesanan Mudah</b><span>Kirim permintaan booking secara praktis</span></div>
+    </div>
+  </div>
+  <section id="villa">
+    <div class="wrap">
+      <div class="section-head"><h2>Pilihan Villa</h2><p>Pilih suasana menginap yang paling kamu sukai.</p></div>
+      <div class="villa-grid">
+        <article class="villa">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Villa modern dengan kolam renang">
+          <div class="villa-body"><span class="tag">Favorit</span><h3>Villa Ocean View</h3><div class="muted">Pemandangan luas • Kolam renang</div><p>Villa bernuansa modern untuk menikmati waktu santai.</p><div class="price">Hubungi kami <small>untuk harga</small></div><a class="btn" href="#booking">Pesan Villa</a></div>
+        </article>
+        <article class="villa">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85" alt="Interior villa yang nyaman">
+          <div class="villa-body"><span class="tag">Nyaman</span><h3>Villa Garden House</h3><div class="muted">Suasana asri • Area bersantai</div><p>Tempat tenang untuk beristirahat dan berkumpul.</p><div class="price">Hubungi kami <small>untuk harga</small></div><a class="btn" href="#booking">Pesan Villa</a></div>
+        </article>
+        <article class="villa">
+          <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=900&q=85" alt="Villa dengan halaman dan kolam">
+          <div class="villa-body"><span class="tag">Untuk keluarga</span><h3>Villa Family Stay</h3><div class="muted">Ruang luas • Area keluarga</div><p>Pilihan untuk menikmati liburan bersama orang terdekat.</p><div class="price">Hubungi kami <small>untuk harga</small></div><a class="btn" href="#booking">Pesan Villa</a></div>
+        </article>
+      </div>
+      <p class="notice">Foto dan nama villa di atas merupakan contoh tampilan. Ganti dengan informasi villa yang sebenarnya sebelum dipublikasikan.</p>
+    </div>
+  </section>
+  <section class="about" id="tentang">
+    <div class="wrap about-grid">
+      <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85" alt="Ruang villa yang terang dan nyaman">
+      <div><div class="eyebrow" style="color:#176b87">Tentang kami</div><h2>Dimas Store, teman untuk liburanmu.</h2><p>Kami menyediakan informasi pilihan villa agar kamu lebih mudah merencanakan waktu istirahat dan liburan. Hubungi kami untuk menanyakan lokasi, fasilitas, harga, dan ketersediaan tanggal.</p>
+      <ul class="checks"><li>Informasi fasilitas villa</li><li>Pilihan sesuai kebutuhan menginap</li><li>Bantuan pertanyaan sebelum pemesanan</li></ul>
+      <a class="btn" href="#booking">Tanya & Booking</a></div>
+    </div>
+  </section>
+  <section class="booking" id="booking">
+    <div class="wrap">
+      <div class="section-head"><h2>Ajukan Pemesanan</h2><p>Isi detail rencana menginapmu. Tim Dimas Store dapat menghubungi kamu untuk konfirmasi.</p></div>
+      <form id="bookingForm">
+        <div><label for="nama">Nama lengkap</label><input id="nama" name="nama" placeholder="Nama kamu" required></div>
+        <div><label for="kontak">Nomor WhatsApp</label><input id="kontak" name="kontak" type="tel" placeholder="08xxxxxxxxxx" required></div>
+        <div><label for="pilihan">Pilihan villa</label><select id="pilihan" name="pilihan"><option>Villa Ocean View</option><option>Villa Garden House</option><option>Villa Family Stay</option></select></div>
+        <div><label for="tanggal">Tanggal check-in</label><input id="tanggal" name="tanggal" type="date" required></div>
+        <div class="full"><label for="pesan">Catatan tambahan</label><textarea id="pesan" name="pesan" rows="3" placeholder="Jumlah tamu atau pertanyaan lainnya"></textarea></div>
+        <div class="full"><button class="btn" type="submit">Kirim Permintaan Booking</button></div>
+      </form>
+      <p class="notice" style="color:#c5d2d7">Form ini masih berupa contoh. Hubungkan ke nomor WhatsApp resmi sebelum digunakan menerima pesanan.</p>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© 2026 Dimas Store. Semua hak dilindungi.</div></footer>
+<script>
+  // Ganti nomor di bawah dengan nomor WhatsApp bisnis, gunakan kode negara 62 tanpa tanda +.
+  const NOMOR_WHATSAPP = "6281234567890";
+  document.getElementById("bookingForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    const data = new FormData(this);
+    const pesan = `Halo Dimas Store, saya ingin mengajukan booking villa.%0A nama: ${data.get("nama")}%0AWhatsApp: ${data.get("kontak")}%0AVilla: ${data.get("pilihan")}%0ACheck-in: ${data.get("tanggal")}%0ACatatan: ${data.get("pesan")}`;
+    if (NOMOR_WHATSAPP === "6281234567890") {
+      alert("Form contoh berhasil diisi. Pemilik website perlu mengganti nomor WhatsApp pada kode website terlebih dahulu.");
+      return;
+    }
+    window.open(`https://wa.me/${NOMOR_WHATSAPP}?text=${encodeURIComponent(pesan)}`, "_blank");
+  });
+</script>
+</body>
+</html>
